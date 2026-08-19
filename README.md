@@ -1,6 +1,6 @@
-# Student-Count-Analysis-Dashboard
+# Student-Depression-Analysis-Dashboard
 
-# 📊 Student Count Analysis — SQL & Tableau
+# 📊 Student Depression Analysis — SQL & Tableau
 
 ## 📌 Project Overview
 
